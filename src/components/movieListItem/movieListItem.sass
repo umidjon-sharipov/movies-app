@@ -1,0 +1,75 @@
+.listGroupItem
+    padding: 15px 20px
+    border-bottom: 1px solid #3d5a80
+
+.listGroupItem:last-child
+    border-bottom: none
+
+.listGroupItem span
+    line-height: 35px
+    font-size: 20px
+    cursor: pointer
+    width: 550px
+
+.listGroupItem input
+    line-height: 35px
+    font-size: 20px
+    text-align: center
+    border: 0
+    border-radius: 2rem
+    outline: none
+
+.listGroupItem button
+    width: 35px
+    height: 35px
+    margin: 3px
+    font-size: 17px
+    border: none
+    cursor: pointer
+
+.listGroupItem .btnCookie
+    color: #e09f3e
+    border-radius: 20%
+    
+.listGroupItem .btnTrash
+    color: #e5383b
+    border-radius: 20%
+
+.listGroupItem .faStar
+    width: 35px
+    height: 35px
+    text-align: center
+    line-height: 35px
+    font-size: 16px
+    color: #ffd700
+    transition: 0.3s all
+    transform: translateX(30px)
+    opacity: 0
+
+.listGroupItem.like .faStar
+    opacity: 1
+    transform: translateX(0)
+
+.listGroupItem.favourite .listGroupItemLabel,
+.listGroupItem.favourite .listGroupItemInput
+    color: #e09f3e
+
+.listGroupItem.favourite .btnStar
+    color: #aeaeae
+
+@media (max-width: 700px)
+    .listGroupItemLabel
+        font-size: 14px !important
+    .listGroupItemInput
+        width: 20%
+        font-size: 14px !important
+
+    .btnCookie, .btnTrash, .faStar
+        width: 20px !important
+        height: 20px !important
+        font-size: 12px
+
+@media (max-width: 500px)
+    .listGroupItemInput
+        width: 30%
+
